@@ -1,3 +1,3 @@
-## This section contains Implementations to frequent Interview Questions in C++
+This section contains Implementations to frequent Interview Questions in C++
 
 
