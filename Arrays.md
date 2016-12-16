@@ -1,0 +1,1 @@
+This section contains Implementations to frequent Array Questions in C++.
