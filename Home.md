@@ -1,1 +1,1 @@
-Welcome to the Codes wiki!
+## Welcome to C++ Algorithm design and implementation repository
