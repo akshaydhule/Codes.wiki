@@ -6,6 +6,6 @@ set(key, value) - Sets or inserts the value if the key is not already present. W
 ### Design: 
 * Doubly Linked list Node (Lnode) - stores value of the key and pointer to previous and next node.
 * Doubly Linked list Node (node) - stores 
-** frequency, 
-** DLL of all keys having same frequency, 
-** Hashmap - maintains mapping of key and pointer to corresponding Lnode in DLL.
+ - frequency, 
+ - DLL of all keys having same frequency, 
+ - Hashmap - maintains mapping of key and pointer to corresponding Lnode in DLL.
