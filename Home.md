@@ -6,3 +6,4 @@
 * [string](https://github.com/akshaydhule/Codes/wiki/String)
 * [Graphs](https://github.com/akshaydhule/Codes/wiki/Graphs)
 * [Trees](https://github.com/akshaydhule/Codes/wiki/trees)
+* [LFU Cache](https://github.com/akshaydhule/Codes/wiki/LFU-Cache-(Least-Frequently-Used))
