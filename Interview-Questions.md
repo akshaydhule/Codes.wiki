@@ -32,4 +32,9 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
   - Given a sorted array of integers nums and integer values a, b and c. Apply a function of the form f(x) = ax2 + bx + c to each element x in the array.
     
     The returned array must be in sorted order. Expected time complexity: O(n)
+* [7. Valid Word Square] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Valid_Word_Square.cpp)
+  - Given a sequence of words, check whether it forms a valid word square. A sequence of words forms a valid word square if the kth row and column read the exact same string.
+    - The number of words given is at least 1 and does not exceed 500.
+    - Word length will be at least 1 and does not exceed 500.
+    - Each word contains only lowercase English alphabets
 
