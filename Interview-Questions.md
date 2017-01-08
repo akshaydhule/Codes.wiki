@@ -20,3 +20,12 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
     - (startIndex and endIndex inclusive) with inc.
     
     Return the modified array after all k operations were executed.
+* [5. Opinion Propagation Algorithm] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Opinion_propagation_problem.cpp)
+  - Given Persons list
+    1. if threshold is 0 then person is promoter
+    2. if threshold is 1 then person can not be promoter
+    3. if threshold is b/w 0 and 1 then the person can be promoter
+    
+    if proportion of its promoter parents is atleast threshold
+    return the list of promoters
+
