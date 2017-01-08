@@ -18,4 +18,5 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
     - Each operation is represented as a triplet: [startIndex, endIndex, inc]
     - which increments each element of subarray A[startIndex ... endIndex]
     - (startIndex and endIndex inclusive) with inc.
+    
     Return the modified array after all k operations were executed.
