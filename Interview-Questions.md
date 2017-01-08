@@ -21,13 +21,12 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
     
     Return the modified array after all k operations were executed.
 * [5. Opinion Propagation Algorithm] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Opinion_propagation_problem.cpp)
-  - Given Persons list
-    1. if threshold is 0 then person is promoter
-    2. if threshold is 1 then person can not be promoter
-    3. if threshold is b/w 0 and 1 then the person can be promoter
+  - Given Persons list:
+    1. if threshold is 0 then person is promoter.
+    2. if threshold is 1 then person can not be promoter.
+    3. if threshold is b/w 0 and 1 then the person can be promoter.
     
-    if proportion of its promoter parents is atleast threshold
-    return the list of promoters
+    if proportion of its promoter parents is atleast threshold. Return the list of promoters.
 * [6. Sort Transformed Array] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Array_Sort_TransformedArray.cpp)
   - Given a sorted array of integers nums and integer values a, b and c. Apply a function of the form f(x) = ax2 + bx + c to each element x in the array.
     
@@ -36,5 +35,5 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
   - Given a sequence of words, check whether it forms a valid word square. A sequence of words forms a valid word square if the kth row and column read the exact same string.
     - The number of words given is at least 1 and does not exceed 500.
     - Word length will be at least 1 and does not exceed 500.
-    - Each word contains only lowercase English alphabets
+    - Each word contains only lowercase English alphabets.
 
