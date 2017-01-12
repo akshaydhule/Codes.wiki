@@ -10,7 +10,7 @@ https://github.com/akshaydhule/Codes/tree/codes/Interview%20Questions
     if the key is not already present. When the cache reached its capacity, it should invalidate the least recently used item before inserting a new item.
 * [2. Round-Robin] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Round_robin.cpp)
   - Given a pipeline of process implement round robin algorithm to process all processes.
-* [3. Valid Parantheses Combinations] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/UberQ2.cpp)
+* [3. Valid Parantheses Combinations] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Parantheses_Combination.cpp)
   - Given string of brackets and '*', find the number of distinct balanced parentheses expressions you can make by replacing the ‘*’ with either ‘(‘ or ‘)’ or removing the ‘*’
     Note : You have to replace each ‘*’ with one of ‘(‘ or ‘)’ or remove it. If removed, assume the string has reduced by 1 character. Duplicate strings are not allowed. The final expressions to be counted have to be distinct As the answer may be large, please output it modulo 1000000007 (10^9+7) Output one integer per line corresponding to each testcase.
 * [4. Array Range Addition] (https://github.com/akshaydhule/Codes/blob/codes/Interview%20Questions/Array_Range_addition.cpp)
