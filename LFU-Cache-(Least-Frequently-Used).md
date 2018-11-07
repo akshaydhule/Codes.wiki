@@ -7,8 +7,10 @@ Link : https://github.com/akshaydhule/Codes/blob/codes/LFU-Cache/LFUcache.cpp
 
 ### Design: 
 * Data structure :
-** Doubly Linked list Node (Lnode) - stores value of the key and pointer to previous and next node. 
-** Doubly Linked list Node (node) - stores 
+1.  Doubly Linked list Node (Lnode) - stores value of the key and pointer to previous and next node. 
+2.  Hashmap for maintaining mapping of key to pointer to node which contains corresponding Lnode.
+
+* Doubly Linked list Node (node) - stores 
  - Frequency.
  - DLL of all keys having same frequency. In decreasing order of occurrence of keys. 
  - Head pointing to most recent.
@@ -18,7 +20,6 @@ Link : https://github.com/akshaydhule/Codes/blob/codes/LFU-Cache/LFUcache.cpp
  - Current Capacity.
  - Maximum Capacity.
  - Root node points to root of node DLL.
- - Hashmap for maintaining mapping of key to pointer to node which contains corresponding Lnode.
 
 ### Cases to Handle : 
 * Get operation : every get operation increments the frequency of key, updates order of recent calls
