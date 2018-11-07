@@ -6,8 +6,9 @@ Link : https://github.com/akshaydhule/Codes/blob/codes/LFU-Cache/LFUcache.cpp
 * set(key, value) - Sets or inserts the value if the key is not already present. When the cache reaches its capacity, it invalidates the least frequently used item before inserting a new item. For the purpose of this problem, when there is a tie (i.e., two or more keys that have the same frequency), the least recently used key gets evicted.
 
 ### Design: 
-* Doubly Linked list Node (Lnode) - stores value of the key and pointer to previous and next node. 
-* Doubly Linked list Node (node) - stores 
+* Data structure :
+** Doubly Linked list Node (Lnode) - stores value of the key and pointer to previous and next node. 
+** Doubly Linked list Node (node) - stores 
  - Frequency.
  - DLL of all keys having same frequency. In decreasing order of occurrence of keys. 
  - Head pointing to most recent.
